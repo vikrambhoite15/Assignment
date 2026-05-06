@@ -4,8 +4,10 @@ import java.util.Scanner;
 
 public class CountDigit {
 
+	// write a program to find out no. of digit of user given number.
+	
 	public static void main(String[] args) {
-		// write a program to find out no. of digit of user given number.
+		
 		
 		Scanner sc=new Scanner(System.in);
 		System.out.println("Enter Input:- ");
@@ -17,7 +19,7 @@ public class CountDigit {
 			no=no/10;
 			count++;
 		}
-		System.out.println("Entered Number of Digit:- "+count);
+		System.err.println("Given number of Digit is:- "+count);
 	}
 
 }

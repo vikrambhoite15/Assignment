@@ -1,10 +1,13 @@
 package whileLoop;
 
-public class EvenNo {
+import java.util.Scanner;
 
+public class EvenNo {
+    
+	//  Print all even numbers between 1 to 50 using while loop.
+	
+	
 	public static void main(String[] args) {
-		
-		//  Print all even numbers between 1 to 50 using while loop.
 
 		int no=1;
 		

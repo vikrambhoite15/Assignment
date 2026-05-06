@@ -23,7 +23,7 @@ public class ReverseDigit {
 			
 		}
 
-		System.out.println("Reverse Digit is:- "+rev);
+		System.err.println("Reverse Digit is:- "+rev);
 
 	}
 

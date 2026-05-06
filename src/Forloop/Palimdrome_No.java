@@ -6,7 +6,7 @@ public class Palimdrome_No {
 		
 		// Write a Program to Check Given Number is a Palindrome or Not.
 		
-		int no=1441;
+		int no=1221;
 		int temp=no;
 		int rem;
 		int rev=0;

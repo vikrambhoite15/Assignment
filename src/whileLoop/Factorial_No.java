@@ -1,0 +1,26 @@
+package whileLoop;
+
+import java.util.Scanner;
+
+public class Factorial_No {
+
+	// Calculate the factorial of a number.
+
+	public static void main(String[] args) {
+
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter the Number:- ");
+		int n=sc.nextInt();
+		
+		int fact=1;
+		int i=n;
+		
+		while(i>1) {
+			
+			fact=fact*i;
+			i--;
+		}
+		System.err.println("Factorial of "+n+"! = "+fact);
+	}
+
+}
